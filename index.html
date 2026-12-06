@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Movie Picker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>What Movie Should I Watch?</h1>
+
+        <p>Enter a movie name or choose a genre!</p>
+
+        <!-- Movie input and autocomplete -->
+        <div class="autocomplete-container">
+
+            <input
+                type="text"
+                id="movieInput"
+                placeholder="Movie name here"
+                autocomplete="off"
+            >
+
+            <div id="suggestions"></div>
+
+        </div>
+
+        <!-- Genre selector -->
+        <select id="genreSelect">
+
+            <option value="all">Any Genre</option>
+            <option value="action">Action</option>
+            <option value="comedy">Comedy</option>
+            <option value="horror">Horror</option>
+            <option value="romance">Romance</option>
+            <option value="animation">Animation</option>
+
+        </select>
+
+        <!-- Choose button -->
+        <button id="chooseBtn">Choose</button>
+
+        <!-- Random movie button -->
+        <button id="randomBtn">Random Movie</button>
+
+        <!-- Reset button -->
+        <button id="resetBtn">Reset</button>
+
+        <!-- Result display -->
+        <div id="result">
+            Your movie will appear here!
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
